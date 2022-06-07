@@ -12,7 +12,8 @@ A collection of learning resources for NeRF-or-Nothing.
 * [Original NeRF project](https://www.matthewtancik.com/nerf)
 * [Great video explanation by Yannic Kilcher](https://www.youtube.com/watch?v=CRlN-cYFxTk)
 * [NeRF Explosion 2020](https://dellaert.github.io/NeRF/)
-* [NeRF example and code walk through in Keras ] (https://keras.io/examples/vision/nerf/)
+* [NeRF example and code walk through in Keras ](https://keras.io/examples/vision/nerf/)
+* [Building a NeRF from scratch in pytorch](https://towardsdatascience.com/its-nerf-from-nothing-build-a-vanilla-nerf-with-pytorch-7846e4c45666)
 
 ### Current State of NeRF
 #### Research paper Collections
