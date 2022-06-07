@@ -6,6 +6,8 @@ A collection of learning resources for NeRF-or-Nothing.
 2. [Structure from motion](#structure-from-motion---sfm)
 3. [Web Servers](#web-servers)
 
+***
+
 # Neural Radiance Fields - NeRF
 ### What is a NeRF?
 * [A Gentle Introduction](https://datagen.tech/guides/synthetic-data/neural-radiance-field-nerf/)
@@ -17,8 +19,12 @@ A collection of learning resources for NeRF-or-Nothing.
 
 ### Current State of NeRF
 #### Research paper Collections
+* https://paperswithcode.com/method/nerf
+* https://github.com/visonpon/New-View-Synthesis
+* https://github.com/yenchenlin/awesome-NeRF (slightly out of date)
+
 #### Individual papers
-Original paper
+* [Original paper](https://www.matthewtancik.com/nerf)
 
 #### Misc NeRF projects
 
@@ -27,7 +33,11 @@ Original paper
 ### What will be used in this project
 Right now the plan is to create an API to potentially integrate multiple NeRF back ends into the web server. Research is being done into which NeRF method will be fast enough 
 
+***
+
 # Structure From Motion - SFM
+
+***
 
 # Web Servers
 This project will use Flask with python for the web server
