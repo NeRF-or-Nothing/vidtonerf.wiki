@@ -7,9 +7,30 @@ A collection of learning resources for NeRF-or-Nothing.
 3. [Web Servers](#web-servers)
 
 # Neural Radiance Fields - NeRF
+### What is a NeRF?
+* [A Gentle Introduction](https://datagen.tech/guides/synthetic-data/neural-radiance-field-nerf/)
+* [Original NeRF project](https://www.matthewtancik.com/nerf)
+* [Great video explanation by Yannic Kilcher](https://www.youtube.com/watch?v=CRlN-cYFxTk)
+* [NeRF Explosion 2020](https://dellaert.github.io/NeRF/)
+* [NeRF example and code walk through in Keras ] (https://keras.io/examples/vision/nerf/)
+
+### Current State of NeRF
+#### Research paper Collections
+#### Individual papers
+Original paper
+
+#### Misc NeRF projects
+
+### Deeper research paper analysis
+
+### What will be used in this project
+Right now the plan is to create an API to potentially integrate multiple NeRF back ends into the web server. Research is being done into which NeRF method will be fast enough 
 
 # Structure From Motion - SFM
 
 # Web Servers
+This project will use Flask with python for the web server
+### What is a webserver?
+
 
 
