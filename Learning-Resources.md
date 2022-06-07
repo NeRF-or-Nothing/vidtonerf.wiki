@@ -28,7 +28,7 @@ A collection of learning resources for NeRF-or-Nothing.
 
 #### Misc NeRF projects
 
-### Deeper research paper analysis
+### [[Deeper research paper analysis | research-paper-analysis]]
 
 ### What will be used in this project
 Right now the plan is to create an API to potentially integrate multiple NeRF back ends into the web server. Research is being done into which NeRF method will be fast enough 
