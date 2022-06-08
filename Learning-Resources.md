@@ -25,6 +25,13 @@ A collection of learning resources for NeRF-or-Nothing.
 
 #### Individual papers
 * [Original paper](https://www.matthewtancik.com/nerf)
+* NVIDIA paper with massive performance increases of 1000X over the original paper, however, it is not-fully open source software :-1:  
+  [Instant Neural Graphics Primitives with a Multiresolution Hash Encoding](https://nvlabs.github.io/instant-ngp/)
+  [Explanation](https://www.casualganpapers.com/fastest_nerf_3d_neural_rendering/Instant-Neural-Graphics-Primitives-explained.html)
+* Use pretrianed Visual Transformers (Vit) to aid with estimating camera pose to create NeRFs with as little as 1-8 views vs 20-100 for the original NeRF.  
+[Putting NeRF on a Diet: Semantically Consistent Few-Shot View Synthesis](https://www.ajayj.com/dietnerf)
+* Replacing the MLP (Neural Network) with a voxel representation for faster convergence. \
+[Direct Voxel Grid Optimization Super-fast Convergence for Radiance Fields Reconstruction](https://sunset1995.github.io/dvgo/)
 
 #### Misc NeRF projects
 
