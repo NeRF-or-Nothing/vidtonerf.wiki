@@ -66,3 +66,11 @@ from Multi-View Stereo](https://arxiv.org/abs/2103.15595)
 * [EfficientNeRF: Efficient Neural Radiance Fields](https://paperswithcode.com/paper/efficientnerf-efficient-neural-radiance)
      * Training: few hours (sub hour if combined with MSVNerf)
      * Inference: Real-time 200+ FPS  
+
+* [Direct Voxel Grid Optimization:  
+Desc: Replace NeRF with voxel grid
+     * Pros: At or above NeRF view synthesis
+     * Cons: 
+     * Memory: (all tests below done on 2080Ti)
+     * Training: < 15 min
+     * Inference: near 1 fps
