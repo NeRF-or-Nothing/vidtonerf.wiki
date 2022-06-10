@@ -1,5 +1,5 @@
 ## Purpose
-Here will be the analysis's of potential papers to integrate into the backend of our project. Since the focus of this project is to get NeRF working in a web app, the most relevant factors are open license, computational resources, robustness to real world data. Breaking this down further these are the most important qualities ranked:
+This page is for the analysis's of potential papers to integrate into the backend of our project. Since the focus of this project is to get NeRF working in a web app, the most relevant factors are open license, computational resources, and robustness to real world data. Breaking this down further here are the most important qualities ranked:
 ### 1. Source code is available and fully open source
 * Open source licenses are licenses that comply with the [Open Source Definition](https://opensource.org/osd)
 ### 2. Speed and memory use in training should be low enough to allow for ease of development
