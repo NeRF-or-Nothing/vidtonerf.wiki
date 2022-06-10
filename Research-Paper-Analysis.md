@@ -74,3 +74,6 @@ Desc: Replace NeRF with voxel grid
      * Memory: (all tests below done on 2080Ti)
      * Training: < 15 min
      * Inference: near 1 fps
+
+* [KiloNeRF: Speeding up Neural Radiance Fields with Thousands of Tiny MLPs](https://paperswithcode.com/paper/kilonerf-speeding-up-neural-radiance-fields)
+* [DONeRF: Towards Real-Time Rendering of Compact Neural Radiance Fields using Depth Oracle Networks](https://paperswithcode.com/paper/donerf-towards-real-time-rendering-of-neural)
