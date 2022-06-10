@@ -77,3 +77,4 @@ Desc: Replace NeRF with voxel grid
 
 * [KiloNeRF: Speeding up Neural Radiance Fields with Thousands of Tiny MLPs](https://paperswithcode.com/paper/kilonerf-speeding-up-neural-radiance-fields)
 * [DONeRF: Towards Real-Time Rendering of Compact Neural Radiance Fields using Depth Oracle Networks](https://paperswithcode.com/paper/donerf-towards-real-time-rendering-of-neural)
+* [VaxNeRF: Revisiting the Classic for Voxel-Accelerated Neural Radiance Field](https://paperswithcode.com/paper/vaxnerf-revisiting-the-classic-for-voxel)
