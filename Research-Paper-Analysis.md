@@ -69,8 +69,8 @@ from Multi-View Stereo](https://arxiv.org/abs/2103.15595)
 
 * [Direct Voxel Grid Optimization: Super-fast Convergence for Radiance Fields Reconstruction](https://sunset1995.github.io/dvgo/)
 Desc: Replace NeRF with voxel grid
-     * Pros: At or above NeRF view synthesis
-     * Cons: 
+     * Pros: At or above NeRF view synthesis, very flexible, supports forward-facing, unbounded 360,
+     * Cons: Custom kernal, Code can only be used for research
      * Memory: (all tests below done on 2080Ti)
      * Training: < 15 min
      * Inference: near 1 fps
