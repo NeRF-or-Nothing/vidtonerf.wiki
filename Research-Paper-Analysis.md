@@ -20,4 +20,5 @@ from Multi-View Stereo](https://arxiv.org/abs/2103.15595)
 * [SqueezeNeRF: Further factorized FastNeRF for memory-efficient inference](https://paperswithcode.com/paper/squeezenerf-further-factorized-fastnerf-for)
 * [EfficientNeRF: Efficient Neural Radiance Field](https://arxiv.org/pdf/2206.00878v1.pdf)
 * [Fast Dynamic Radiance Fields with Time-Aware Neural Voxels](https://paperswithcode.com/paper/fast-dynamic-radiance-fields-with-time-aware)
-*
+* [TensoRF: Tensorial Radiance Fields](https://paperswithcode.com/paper/tensorf-tensorial-radiance-fields)
+> 
