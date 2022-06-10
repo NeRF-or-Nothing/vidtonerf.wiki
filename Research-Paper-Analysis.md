@@ -54,3 +54,15 @@ Desc: Instead of using a MLP this paper repesents the radiance field of a scene 
      * Memory: \< 75 MB
      * Training: \< 10-30 min
      * Inference: unknown (probably fast?)
+  
+* [MVSNeRF: Fast Generalizable Radiance Field Reconstruction
+from Multi-View Stereo](https://arxiv.org/abs/2103.15595)
+     * Pros: Trainable for multiple scenes, better then Pixel NeRF in quality  
+     * Cons: Worse then Nerf in quality
+     * Memory: (all tests below done on 2080Ti)
+     * Training: 15 min decent results (sometimes as slow as NeRF like with 360)
+     * Inference: unknown (likely same as NeRF)
+
+* [EfficientNeRF: Efficient Neural Radiance Fields](https://paperswithcode.com/paper/efficientnerf-efficient-neural-radiance)
+     * Training: few hours (sub hour if combined with MSVNerf)
+     * Inference: Real-time 200+ FPS  
