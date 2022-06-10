@@ -67,7 +67,7 @@ from Multi-View Stereo](https://arxiv.org/abs/2103.15595)
      * Training: few hours (sub hour if combined with MSVNerf)
      * Inference: Real-time 200+ FPS  
 
-* [Direct Voxel Grid Optimization:  
+* [Direct Voxel Grid Optimization: Super-fast Convergence for Radiance Fields Reconstruction](https://sunset1995.github.io/dvgo/)
 Desc: Replace NeRF with voxel grid
      * Pros: At or above NeRF view synthesis
      * Cons: 
