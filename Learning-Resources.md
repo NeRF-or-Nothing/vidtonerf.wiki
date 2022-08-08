@@ -46,9 +46,6 @@ Right now the plan is to create an API to potentially integrate multiple NeRF ba
 
 ***
 
-# Web Servers
-This project will use Flask with python for the web server
-### What is a webserver?
 
 
 
