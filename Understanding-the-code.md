@@ -19,3 +19,4 @@ This works like the simple comparison, but instead of using the average, uses 1 
 **Euclidean distance:**
 Computes the difference between one camera and the other as one number: simply, the sqrt( (x1-x2)^2 + (y1-y2)^2 + (z1-z2)^2))
 
+To change any of the distance-based sampling, edit the isSimple function.
